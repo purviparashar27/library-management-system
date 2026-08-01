@@ -1,0 +1,8 @@
+# isbn,title,author,genre,publishYear,totalCopies,availableCopies
+978-0-7432-7356-5,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,5,4
+978-0-13-235088-4,Clean Code,Robert C. Martin,Technology,2008,4,3
+978-0-7352-1129-2,Atomic Habits,James Clear,Self-Help,2018,6,6
+978-0-451-52493-5,1984,George Orwell,Fiction,1949,3,2
+978-0-06-112008-4,To Kill a Mockingbird,Harper Lee,Fiction,1960,4,4
+978-0-593-07875-4,Sapiens,Yuval Noah Harari,History,2014,5,5
+978-0-1234-5678-9,Modern Java Programming,Joshua Bloch,Technology,2024,3,3

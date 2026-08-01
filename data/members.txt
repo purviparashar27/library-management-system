@@ -1,0 +1,6 @@
+# memberId,name,email,phone,joinDate
+M-001,Priya Mehta,priya.m@example.com,9876543210,15-01-2026
+M-002,Rahul Gupta,rahul.g@example.com,9812345678,20-02-2026
+M-003,Ananya Sharma,ananya.s@example.com,9765432109,10-03-2026
+M-004,Vikram Patel,vikram.p@example.com,9988776655,05-04-2026
+M-005,Dev Sharma,dev@example.com,9123456789,01-08-2026
